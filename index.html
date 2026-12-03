@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PEESTORE - Vente de Téléphones</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+}
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:center;
+    padding:15px;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.price{
+    color:#0d6efd;
+    font-size:22px;
+    font-weight:bold;
+}
+
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📱 PEESTORE</h1>
+    <p>Les meilleurs smartphones au meilleur prix</p>
+</header>
+
+<nav>
+    <a href="#">Accueil</a>
+    <a href="#">Téléphones</a>
+    <a href="#">Promotions</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250x200" alt="iPhone">
+        <h3>iPhone 15 Pro</h3>
+        <p>256 Go - Titan</p>
+        <p class="price">950 000 FCFA</p>
+        <button>Acheter</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250x200" alt="Samsung">
+        <h3>Samsung Galaxy S24</h3>
+        <p>128 Go</p>
+        <p class="price">720 000 FCFA</p>
+        <button>Acheter</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250x200" alt="Tecno">
+        <h3>Tecno Camon 30</h3>
+        <p>256 Go</p>
+        <p class="price">220 000 FCFA</p>
+        <button>Acheter</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 PEESTORE - Tous droits réservés</p>
+    <p>WhatsApp : +237 6 XX XX XX XX</p>
+</footer>
+
+</body>
+</html>
